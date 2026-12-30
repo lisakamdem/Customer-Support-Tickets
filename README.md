@@ -36,8 +36,8 @@ Run in this order:
 
 | File | What it covers |
 |---|---|
-| SQL - Customer Project - Data validation.sql | Import check, duplicates, missing values, value ranges, impossible timestamps |
-| SQL - Customer Project.sql | Volume, resolution time, satisfaction by segment, speed vs. satisfaction |
+| Customer Project - Data validation.sql | Import check, duplicates, missing values, value ranges, impossible timestamps |
+| Customer Project.sql | Volume, resolution time, satisfaction by segment, speed vs. satisfaction |
 | customer support. pdf | Visualizations, resolution time, average satisfaction, priority |
 
 ## Skills demonstrated
