@@ -1,7 +1,7 @@
 # Customer Support Tickets Analysis (SQL)
 
 ## Overview
-Analysis of 8,469 customer support tickets from a Kaggle dataset, using SQL customer_support_tickets and Power BI. I validated the data, looked for patterns in ticket volume, resolution time and customer satisfaction, and tested whether faster resolution leads to higher satisfaction.
+Analysis of 8,469 customer support tickets from a Kaggle dataset, using SQL Server and Power BI. I validated the data, looked for patterns in ticket volume, resolution time and customer satisfaction, and examined whether faster resolution leads to higher satisfaction.
 
 **Questions**
 1. Is the data clean enough to analyze?
@@ -44,3 +44,4 @@ Run in this order:
 - Data validation and cleaning decisions explained in comments
 - CTEs, CASE bucketing, conditional aggregation, date arithmetic with `datediff`
 - Reporting sample sizes and ranges, including "no meaningful difference" results
+- Power BI
