@@ -38,10 +38,14 @@ Run in this order:
 |---|---|
 | Customer Project - Data validation.sql | Import check, duplicates, missing values, value ranges, impossible timestamps |
 | Customer Project.sql | Volume, resolution time, satisfaction by segment, speed vs. satisfaction |
-| customer support.pdf | Visualizations, resolution time, average satisfaction, priority |
+| Customer Support - Power BI.pdf | Visualizations, resolution time, average satisfaction, priority |
 
 ## Skills demonstrated
 - Data validation and cleaning decisions explained in comments
 - CTEs, CASE bucketing, conditional aggregation, date arithmetic with `datediff`
 - Reporting sample sizes and ranges, including "no meaningful difference" results
 - Power BI
+
+## Source
+**Link:** https://www.kaggle.com/datasets/suraj520/customer-support-ticket-dataset
+**License:** CC0: Public Domain
